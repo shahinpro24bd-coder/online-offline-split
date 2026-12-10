@@ -75,27 +75,23 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Dietician Sanzida Sharmeen | Senior Clinical Dietician in Dhaka" },
+      { name: "description", content: "Senior Clinical Dietician & Nutritionist in Dhaka — diabetic, kidney, onco, autism, weight and pregnancy nutrition with Dietician Sanzida Sharmeen." },
+      { name: "author", content: "Dietician Sanzida Sharmeen" },
+      { property: "og:title", content: "Dietician Sanzida Sharmeen | Senior Clinical Dietician in Dhaka" },
+      { property: "og:description", content: "Senior Clinical Dietician & Nutritionist in Dhaka — diabetic, kidney, onco, autism, weight and pregnancy nutrition with Dietician Sanzida Sharmeen." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,
